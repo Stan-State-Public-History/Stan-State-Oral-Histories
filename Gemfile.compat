@@ -1,0 +1,16 @@
+# Compatibility bundle for older macOS system Ruby (2.6).
+# The deployment workflow uses Ruby 3.3; this file is only for local preview.
+source 'https://rubygems.org'
+
+gem 'jekyll', '~> 4.2.2'
+gem 'webrick', '~> 1.7'
+gem 'logger', '~> 1.6'
+gem 'base64', '~> 0.2'
+gem 'ostruct', '~> 0.6'
+gem 'rake', '~> 13.2'
+gem 'csv', '~> 3.3'
+gem 'fileutils', '~> 1.7'
+gem 'mini_magick', '~> 4.13'
+gem 'image_optim', '~> 0.31'
+gem 'image_optim_pack', '~> 0.9'
+gem 'ffi', '~> 1.15.5'
